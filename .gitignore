@@ -1,0 +1,15 @@
+# data and large files: cite and link them, do not commit them
+*.npy
+*.pt
+*.pth
+*.zip
+*.tif
+*.jpg
+*.jpeg
+*.png
+!figures/*.png
+data/
+__pycache__/
+.ipynb_checkpoints/
+kaggle.json
+access_token
